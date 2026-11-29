@@ -1,0 +1,4 @@
+
+# IDE / local R session files
+.idea/
+.Rprofile
